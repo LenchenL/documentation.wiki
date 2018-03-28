@@ -1,5 +1,3 @@
-# Walkthrough: TriMedX Okta setup
-
 The goal of this document is to provide instructions regarding the third-party authorization API setup.
 >Note: It is strongly recommended to read all deployment-related documents to understand how the settings are interconnected and mutually dependent
 
