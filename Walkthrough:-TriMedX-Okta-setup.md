@@ -31,7 +31,7 @@ The settings that we tune in this section are interconnected with the deployment
 Example: 
 http://localhost:54478/ (Admin)
 http://localhost:54477/ (CAM)
-![appsetup](images/appsetup.png)
+![appsetup](https://raw.githubusercontent.com/LenchenL/documentation/master/images/appsetup.png)
 5. **Login redirect URIs**:
     1. Add base Admin Portal URI, e.g. http://localhost:54478/
     2. Add CAM Portal login redirect, e.g. http://localhost:54477/app. It means that the `localhost:54477` should be substituted with the relevant `address:port` and after it added `/app`
@@ -80,7 +80,7 @@ The stage when you need to apply Okta settings locally comes after you unpacked 
 1. Open the physical path of your CAM website, find `appsettings.Production.json` file.
 2. Open this file with any text editor (Notepad, Visual Studio or any other IDE)
 3. In the Authentication group of settings you need to set up arguments
-![camlocalsettings](images/camlocalsettings.png)
+![camlocalsettings](https://github.com/LenchenL/documentation/blob/master/images/camlocalsettings.png)
     1. ```"Authority": "https://trimedx.oktapreview.com"``` - this is your Okta domain
     2. ```"Audience": "0oad3e4n0q8timfky0h7"``` - this is your client ID. Client ID you can find in Applications general settings in Okta:
     ![clientid](https://raw.githubusercontent.com/LenchenL/documentation/master/images/clientid.png)
